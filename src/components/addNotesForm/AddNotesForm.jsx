@@ -33,7 +33,7 @@ const AddNotesForm = ({ onClose }) => {
         }
 
         let content = editor.getHTML();
-        content = sanitizeHtml(content); // Очищаем HTML
+        content = sanitizeHtml(content);
 
         const newNoteCreate = {
             id: uuidv4(),
