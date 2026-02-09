@@ -1,0 +1,22 @@
+.header-container {
+    display: flex;
+    gap: 20px;
+    border-bottom: #CDCDCD solid 5px;
+    flex-shrink: 0;
+    h1 {
+        font-style: normal;
+        font-weight: 400;
+        font-size: 32px;
+        line-height: 35px;
+        display: flex;
+        align-items: center;
+        text-align: center;
+
+        background: radial-gradient(33.02% 441.14% at 51.42% 100%, #FB6868 0%, #FF985C 50.65%, #46BEA6 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+    }
+
+}
+

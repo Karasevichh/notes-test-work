@@ -1,0 +1,63 @@
+.notes-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    flex: 1;
+    gap: 20px;
+    width: 380px;
+    margin: 0 auto;
+    & .notes-element {
+        width: 380px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background: #f5e8af85;
+        box-shadow: 1px 2px 5px rgba(0, 0, 0, 0.25);
+        border-radius: 8px;
+        & .brdr-h {
+            width: 100%;
+            border-bottom: 2px solid #000000;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+        }
+        p {
+            font-size: 14px;
+            line-height: 16px;
+            color: #333;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+            width: 50%;
+        }
+        & .edit-btn {
+            background: none;
+            border: none;
+            cursor: pointer;
+        }
+        & .delete-btn {
+            background: none;
+            border: none;
+            cursor: pointer;
+        }
+    }
+    & .notes-btn {
+        width: 139px;
+        height: 38px;
+        border: 2px solid #CDCDCD;
+        border-radius: 20px;
+        button {
+            width: 100%;
+            height: 100%;
+            background: none;
+            border: none;
+            font-size: 14px;
+            cursor: pointer;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+    }
+}
